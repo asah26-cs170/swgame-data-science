@@ -4,7 +4,7 @@ Dashboard berbasis **Streamlit** untuk melihat hasil forecast kebutuhan bahan ba
 
 Dashboard tidak menghitung model apa pun. Forecast dihitung oleh **pipeline** yang berjalan terpisah (`pipeline.py`) dan disimpan di database Neon, schema `forecasting`. Dashboard hanya membaca hasil tersebut memakai role **read-only**.
 
-Tampilannya sengaja dibuat sama dengan dashboard `Dashboard_Analisis` (tema, sidebar, header, kartu, tabel, dan grafik).
+Link Dashboard Forecasting: https://sw-game-forecasting-dashboard.streamlit.app/daily_forecast
 
 ## Fitur
 
@@ -163,5 +163,4 @@ Jika database belum berisi hasil forecast, dashboard menampilkan peringatan. Jal
 | "Prediksi harian belum tersedia untuk run ini"                | Run tersebut belum punya snapshot `tebakan_harian`. Pilih periode lain atau jalankan ulang pipeline                  |
 | "Bentuk data prediksi harian belum dikenali"                  | Buka **Isi payload** untuk melihat bentuk datanya, lalu sesuaikan `parse_daily_payload` di `forecast_data.py`        |
 | Cabang tertentu tidak muncul di filter                        | Periode yang dipilih tidak punya hasil untuk cabang itu                                                              |
-| Hasil pipeline terbaru belum muncul                           | Tunggu sampai 5 menit (cache), atau muat ulang halaman                                                               |
-| Tampilan tidak seperti dashboard analisis                     | Pastikan `streamlit run` dijalankan dari folder `Dashboard/` agar `.streamlit/config.toml` terbaca                   |
+| Hasil pipeline terbaru belum muncul                           | Tunggu sampai 5 menit (cache), atau muat ulang halaman                                                               |                  |
