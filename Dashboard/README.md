@@ -129,7 +129,7 @@ Jika database belum berisi hasil forecast, dashboard menampilkan peringatan. Jal
 
 1. Arahkan _main file path_ ke `app.py` di folder `Dashboard/`.
 2. Isi `DASHBOARD_DATABASE_URL` di menu **Secrets** (format TOML seperti di atas), bukan di repo.
-3. Tema dibaca dari `.streamlit/config.toml` di folder kerja saat `streamlit run` dijalankan. Jika folder `Dashboard/` berada di subfolder repo, pastikan file ini juga ada di folder kerja aplikasi (biasanya root repo). Tanpa itu, dashboard tetap jalan, tetapi warna aksen widget (misalnya pilihan yang aktif) bisa berbeda dari dashboard analisis.
+3. Tema dibaca dari `.streamlit/config.toml` di folder kerja saat `streamlit run` dijalankan. Jika folder `Dashboard/` berada di subfolder repo, pastikan file ini juga ada di folder kerja aplikasi (biasanya root repo).
 
 ## Cara Membaca Hasilnya
 
